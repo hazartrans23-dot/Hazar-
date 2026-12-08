@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hazar Transport - Kahramanmaraş</title>
+<style>
+body{font-family:Arial;text-align:center;padding:40px;background:#f5f5f5}
+h1{color:#111} .btn{display:inline-block;padding:15px 25px;background:#25D366;color:#fff;text-decoration:none;border-radius:10px;font-size:18px;margin-top:20px}
+.card{background:#fff;padding:20px;border-radius:15px;max-width:500px;margin:20px auto}
+</style>
+</head>
+<body>
+<h1>HAZAR TRANSPORT</h1>
+<p>Kahramanmaraş - Şehir İçi & Şehirler Arası Taşımacılık</p>
+<div class="card">
+<h2>Hizmetlerimiz</h2>
+<p>🚖 Taksi & Transfer<br>🚐 VIP Taşıma<br>📦 Nakliye</p>
+<a class="btn" href="https://wa.me/905000000000">WhatsApp'tan Yaz</a>
+<p style="margin-top:15px">7/24 Hizmetinizdeyiz</p>
+</div>
+</body>
+</html>
